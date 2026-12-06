@@ -195,6 +195,12 @@
     line-height: 32px;
     color: var(--ink-soft);
   }
+  .memo.main h2.jp-title {
+    font-family: var(--font-mincho); font-style: normal;
+    font-size: 26px; letter-spacing: 0.08em; line-height: 64px;
+    margin-left: -0.5em;
+  }
+  .memo.main p.note + p.note { margin-top: 32px; }
   .memo.main .stamp {
     position: absolute; right: 26px; top: 34px;
     width: 64px; height: 64px;
@@ -317,13 +323,14 @@
 
       <article class="memo main">
         <span class="pin" aria-hidden="true"></span>
-        <div class="stamp" aria-hidden="true">準備<br />中</div>
-        <div class="date">2026.11 —</div>
-        <h2>Coming Soon</h2>
-        <p class="jp">ただいま準備中です。</p>
-        <p class="note">
-          制作の記録、試したこと、うまくいかなかったこと。そういう小さな走り書きを、この板にそっと留めていく予定です。
-        </p>
+        <div class="stamp" aria-hidden="true">公開</div>
+        <div class="date">2026.12.06</div>
+        <h2 class="jp-title">『こころ、結晶る。』</h2>
+        <p class="jp">優しい逃避、優しい刺激、優しい孤立。</p>
+        <p class="note">『こころ、結晶る。』のコンセプトは「優しい逃避、優しい刺激、優しい孤立」。こくん堂で最初に構想したゲームでもあります。</p>
+        <p class="note">Unityでの制作に挫折し、一度は開発を断念。長らく凍結されていたプロジェクトでしたが、AIに仕様書を渡してコーディングを丸投げするという方法で、奇跡の復活を遂げました。</p>
+        <p class="note">当初は素材すらなく、ほとんどがコードによる描画でしたが、もともとローポリゴン調のゲームを構想していたことが幸いし、それなりに世界が出来上がりました。</p>
+        <p class="note">そこから少しずつ素材を追加し、演出や遊びを磨いて、ようやくリリースに辿り着きました( °◃◦)💎</p>
         <p class="sign">― こくん堂</p>
       </article>
 
@@ -332,7 +339,7 @@
         <h3>To Do</h3>
         <ul>
           <li class="done"><span class="box"></span><span class="t">ページをつくる</span></li>
-          <li><span class="box"></span><span class="t">最初のメモを書く</span></li>
+          <li class="done"><span class="box"></span><span class="t">最初のメモを書く</span></li>
           <li><span class="box"></span><span class="t">Oracle Forge の制作記</span></li>
         </ul>
       </aside>
@@ -345,7 +352,7 @@
           <path d="M10 18 L10 21 L14 21 L14 18"></path>
           <circle cx="12" cy="12" r="2" stroke-opacity="0.5"></circle>
         </svg>
-        <p>灯りはともしてあります。<br /><span class="soft">もう少しだけ、<span style="white-space:nowrap">お待ちください。</span></span></p>
+        <p>最初の一枚、留めました。<br /><span class="soft">これから少しずつ、<span style="white-space:nowrap">増えていきます。</span></span></p>
       </aside>
 
     </section>
