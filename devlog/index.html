@@ -197,9 +197,15 @@
   }
   .memo.main h2.jp-title {
     font-family: var(--font-mincho); font-style: normal;
-    font-size: 26px; letter-spacing: 0.08em; line-height: 64px;
-    margin-left: -0.5em;
+    font-size: clamp(20px, 5.4vw, 26px); letter-spacing: 0.06em; line-height: 64px;
+    white-space: nowrap; margin-left: -0.45em;
   }
+  .memo.main p.jp, .memo.main p.note {
+    word-break: auto-phrase;
+    text-wrap: pretty;
+    line-break: strict;
+  }
+  .memo.main .ph { display: inline-block; }
   .memo.main p.note + p.note { margin-top: 32px; }
   .memo.main .stamp {
     position: absolute; right: 26px; top: 34px;
@@ -326,11 +332,11 @@
         <div class="stamp" aria-hidden="true">公開</div>
         <div class="date">2026.12.06</div>
         <h2 class="jp-title">『こころ、結晶る。』</h2>
-        <p class="jp">優しい逃避、優しい刺激、優しい孤立。</p>
-        <p class="note">『こころ、結晶る。』のコンセプトは「優しい逃避、優しい刺激、優しい孤立」。こくん堂で最初に構想したゲームでもあります。</p>
+        <p class="jp"><span class="ph">優しい逃避、</span><span class="ph">優しい刺激、</span><span class="ph">優しい孤立。</span></p>
+        <p class="note">『こころ、結晶る。』のコンセプトは「優しい逃避、優しい刺激、優しい孤立」。こくん堂で<span class="ph">最初に構想したゲームでもあります。</span></p>
         <p class="note">Unityでの制作に挫折し、一度は開発を断念。長らく凍結されていたプロジェクトでしたが、AIに仕様書を渡してコーディングを丸投げするという方法で、奇跡の復活を遂げました。</p>
-        <p class="note">当初は素材すらなく、ほとんどがコードによる描画でしたが、もともとローポリゴン調のゲームを構想していたことが幸いし、それなりに世界が出来上がりました。</p>
-        <p class="note">そこから少しずつ素材を追加し、演出や遊びを磨いて、ようやくリリースに辿り着きました( °◃◦)💎</p>
+        <p class="note">当初は素材すらなく、ほとんどがコードによる描画でしたが、もともとローポリゴン調のゲームを構想していたことが幸いし、それなりに<span class="ph">世界が出来上がりました。</span></p>
+        <p class="note">そこから少しずつ素材を追加し、演出や遊びを磨いて、ようやくリリースに辿り着きました<span class="ph">( °◃◦)💎</span></p>
         <p class="sign">― こくん堂</p>
       </article>
 
