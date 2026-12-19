@@ -195,6 +195,22 @@
     line-height: 32px;
     color: var(--ink-soft);
   }
+  .memo.main .store {
+    margin: 32px 0 0;
+    display: inline-flex; align-items: center; gap: 8px;
+    height: 32px; padding: 0 14px;
+    font-family: var(--font-sans-jp);
+    font-size: 12px; letter-spacing: 0.07em;
+    color: var(--ink);
+    border: 1px solid rgba(42, 39, 35, 0.28);
+    border-radius: 2px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: border-color var(--dur-base) var(--ease-shrine), color var(--dur-base) var(--ease-shrine);
+  }
+  .memo.main .store:hover { border-color: #405678; color: #405678; }
+  .memo.main .store svg { width: 13px; height: 13px; opacity: 0.75; }
+  .memo.main .store + .sign { margin-top: 0; }
   .memo.main h2.jp-title {
     font-family: var(--font-mincho); font-style: normal;
     font-size: clamp(20px, 5.4vw, 26px); letter-spacing: 0.06em; line-height: 64px;
@@ -346,6 +362,12 @@
         <p class="note">Unityでの制作に挫折し、一度は開発を断念。長らく凍結されていたプロジェクトでしたが、AIに仕様書を渡してコーディングを丸投げするという方法で、奇跡の復活を遂げました。</p>
         <p class="note">当初は素材すらなく、ほとんどがコードによる描画でしたが、もともとローポリゴン調のゲームを構想していたことが幸いし、それなりに世界が<span class="ph">出来上がり</span>ました。</p>
         <p class="note">そこから少しずつ素材を追加し、演出や遊びを磨いて、ようやくリリースに辿り着きました<span class="ph">( °◃◦)💎</span></p>
+        <a class="store" href="https://play.google.com/store/apps/details?id=io.github.cokundo.kokorokesshouru"
+           target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3.5 L15.5 12 L4 20.5 Z"></path><path d="M4 3.5 L19.5 12 L4 20.5"></path></svg>
+          Google Play で見る
+        </a>
         <p class="sign">― こくん堂</p>
       </article>
 
@@ -380,6 +402,12 @@
         <p class="note">でも、カードを一組ぶん印刷するとなると、ちょっと大がかりです。<span class="ph">じゃあ、</span>画像のままスマホで並べられたらいいのでは？ そう思ってアプリを探したものの、欲しかったものが見つからず。ほな、作ってみよう。<span class="ph">Oracle Forge</span>は、そんなところから始まりました。</p>
         <p class="note">カードを並べるだけでなく、「この一枚、もう少し詳しく見たい」と思ったときに補足のカードを引いたり、自分で並べ方を決めたり。自分が占うときに欲しかったことを、少しずつ足していきました。</p>
         <p class="note"><span class="ph">( °◃◦)🔮</span></p>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.oracleforge.app"
+           target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3.5 L15.5 12 L4 20.5 Z"></path><path d="M4 3.5 L19.5 12 L4 20.5"></path></svg>
+          Google Play で見る
+        </a>
         <p class="sign">― こくん堂</p>
       </article>
 
