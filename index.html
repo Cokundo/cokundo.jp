@@ -241,67 +241,12 @@
     padding: 5px 11px;
   }
 
-  /* 公開前のアプリ。出ているアプリと同じ重さで並べると
-     「もう遊べる」と誤解されるので、一段静かに置く。 */
-  .app-upcoming {
-    margin-top: 56px;
-    padding-top: 36px;
+  .app-second {
+    margin-top: 64px;
+    padding-top: 44px;
     border-top: 1px solid var(--line-soft);
-    display: grid;
-    grid-template-columns: 112px 1fr;
-    gap: 28px;
-    align-items: start;
   }
-  .app-upcoming .icon img {
-    width: 100%;
-    display: block;
-    border-radius: 22%;
-    filter: drop-shadow(0 14px 30px rgba(0,0,0,0.5));
-  }
-  .app-upcoming .badge {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 10.5px;
-    letter-spacing: 0.14em;
-    color: var(--c-kogane);
-    border: 1px solid var(--line-soft);
-    border-radius: 2px;
-    padding: 4px 10px;
-  }
-  .app-upcoming h3 {
-    font-family: var(--font-mincho);
-    font-weight: 400;
-    font-size: 24px;
-    letter-spacing: 0.06em;
-    color: var(--c-silk);
-    margin: 14px 0 0;
-  }
-  .app-upcoming .platform {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    color: var(--c-kinari-dim);
-    margin-top: 8px;
-    display: block;
-  }
-  .app-upcoming p {
-    font-family: var(--font-sans-jp);
-    font-size: 14px;
-    line-height: 2;
-    color: var(--c-silk-soft);
-    margin: 16px 0 0;
-    letter-spacing: 0.03em;
-  }
-  .app-upcoming .features { margin: 18px 0 0; display: flex; gap: 8px; flex-wrap: wrap; }
-  .app-upcoming .features span {
-    font-family: var(--font-sans-jp);
-    font-size: 11.5px;
-    letter-spacing: 0.06em;
-    color: var(--c-silk-soft);
-    border: 1px solid var(--line-soft);
-    border-radius: 2px;
-    padding: 5px 11px;
-  }
+  .app-hero .box.icon img { border-radius: 22%; }
 
   .shots {
     margin-top: 40px;
@@ -398,7 +343,6 @@
     .app-hero .box { max-width: 200px; }
     dl.contact > div { grid-template-columns: 1fr; gap: 4px; }
     .shots { max-width: 100%; }
-    .app-upcoming { grid-template-columns: 92px 1fr; gap: 20px; }
   }
 </style>
 </head>
@@ -497,23 +441,60 @@
       </div>
       <p class="shots-note">※ 実際のアプリ画面（指でカードを混ぜる / カード箱を選ぶ）です。</p>
 
-      <div class="app-upcoming">
-        <div class="icon">
+      <div class="app-hero app-second">
+        <div class="box icon">
           <img src="assets/products/kokoro-crystal-icon.png" alt="こころ結晶る。" />
         </div>
         <div class="meta">
-          <span class="badge">COMING SOON</span>
           <h3>こころ結晶る。</h3>
-          <span class="platform">Android / 近日公開</span>
-          <p>その日の気持ちを、ひとこと日記に書く。言葉は、色と形のちがう結晶になって、室礼の間に生えてきます。結晶は好きなように手放せます。叩いて割る、囲炉裏で燃やす、棚に残してときどき眺める。凪の浜の波に磨かせると、角のとれた硝子になって浜に残り、拾って帰れば窓辺に並びます。</p>
+          <span class="platform">Android / スマートフォン向け</span>
+          <p>
+            日記を書くと、気持ちが結晶になって部屋に生える。<br />
+            割る。燃やす。飾る。外へ持ち出して、波に磨かせる。<br />
+            暦がめぐれば祭りがあって、結晶は花火にもなる。<br />
+            ときどき、影が出る。
+          </p>
           <div class="features">
-            <span>ひとこと日記</span>
-            <span>気持ちが結晶になる</span>
-            <span>手放し方を選ぶ</span>
-            <span>九つの月と五つの相</span>
+            <span>広告なし</span>
+            <span>ログインボーナスなし</span>
+            <span>日記は端末の中だけ</span>
+          </div>
+          <a class="store" href="https://play.google.com/store/apps/details?id=io.github.cokundo.kokorokesshouru"
+             target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3.5 L15.5 12 L4 20.5 Z"></path><path d="M4 3.5 L19.5 12 L4 20.5"></path></svg>
+            Google Play で見る
+          </a>
+        </div>
+      </div>
+
+      <div class="shots">
+        <div class="shot" data-shot="assets/screenshots/kokoro-crystal-1_heya.jpg" data-alt="こころ結晶る。 画面">
+          <div class="ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.9"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M10 5 h4"></path></svg>
+            <span>アプリ画面<br />スクリーンショット</span>
+          </div>
+        </div>
+        <div class="shot" data-shot="assets/screenshots/kokoro-crystal-2_hibi.jpg" data-alt="こころ結晶る。 画面">
+          <div class="ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.9"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M10 5 h4"></path></svg>
+            <span>アプリ画面<br />スクリーンショット</span>
+          </div>
+        </div>
+        <div class="shot" data-shot="assets/screenshots/kokoro-crystal-4_kesshousai.jpg" data-alt="こころ結晶る。 画面">
+          <div class="ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.9"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M10 5 h4"></path></svg>
+            <span>アプリ画面<br />スクリーンショット</span>
+          </div>
+        </div>
+        <div class="shot" data-shot="assets/screenshots/kokoro-crystal-6_tohibi.jpg" data-alt="こころ結晶る。 画面">
+          <div class="ph">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.9"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M10 5 h4"></path></svg>
+            <span>アプリ画面<br />スクリーンショット</span>
           </div>
         </div>
       </div>
+      <p class="shots-note">※ 実際のアプリ画面（部屋 / 結晶を割る / 結晶祭 / 遠火の山）です。</p>
     </section>
 
     <section class="block">
@@ -560,7 +541,7 @@
       probe.onload = function () {
         var img = document.createElement('img');
         img.src = src;
-        img.alt = 'Oracle Forge 画面';
+        img.alt = slot.getAttribute('data-alt') || 'Oracle Forge 画面';
         slot.insertBefore(img, slot.firstChild);
         slot.classList.add('has-img');
         var ph = slot.querySelector('.ph');
